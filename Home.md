@@ -13,6 +13,8 @@ Objetivo: Controlar movimientos en la caja fuerte que tenemos en nuestros hogare
 
 Uso del Blynk: Graficos para medir iluminacion y graficos para medir la temperatura, correo electronico para ser noticados, y el boton para indicar cuando nos queremos enviar un correo electronico.
 
+![](https://www.facebook.com/photo.php?fbid=10153832909423196&set=p.10153832909423196&type=3&theater)
+
 ###Bus
 Participantes:
 
