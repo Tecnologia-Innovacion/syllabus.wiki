@@ -27,4 +27,8 @@ Objetivo:
 
 Uso del Blynk:
 
-###agregar...
+###agregar sus proyectos
+
+##Recomendaciones
+
+##Conclusiones
