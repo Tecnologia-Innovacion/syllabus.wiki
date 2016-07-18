@@ -16,16 +16,16 @@ Uso del Blynk: Gráficos para medir iluminación y gráficos para medir la tempe
 
 
 ###Bus
-Participantes:
+Participantes: Rafael Corrales, Nicolas Corrales, Gabriela Castro, Alejandra Chavarría, Hubert Vargas, Gina Solari, Carlos Barrantes, Andy Pearson.
 
-Objetivo:
+Objetivo: Dispositivo que permita hacer monitoreo de los espacios disponibles en un transporte público, y con esto determinar la preferencia de utilizar un servicio (por ejemplo Buses) versus otro servicio (por ejemplo Trenes).
 
-Uso del Blynk:
+Uso del Blynk: Blynk permite ser el dispositivo que recolecta la información sobre el uso de los asientos en el transporte, con por medio de un sensor de presión (o sea cuando la persona utiliza el asiento) se puede determinar la cantidad de asientos utilizados, y por ende los disponibles.  La aplicación de Blynk muestra en un gráfico variaciones según el uso del asiento. Esta información podría ser utilizada por una segunda app programada para ser usada libremente para el usuario que muestre la totalidad de la información por unidad de transporte.
 
 ###Alarma
 Participantes:
 
-Objetivo:
+Objetivo: 
 
 Uso del Blynk:
 
