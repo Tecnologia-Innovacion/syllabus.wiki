@@ -32,7 +32,9 @@ Uso del Blynk:
 ###Sensores de presión 
 Participantes: Daniel Gallegos, Álvaro Monge, Ximena Ruíz, Rebeca Matamoros, Hugo Gutierrez
 
-Objetivo: Sensor 1) Controlar las horas diarias que tenemos el celular en la mano mediante una base para colocar el celular en los momentos que no lo estamos utilizando. Sensor 2) Controlar 
+Objetivo: Sensor 1) Controlar las horas diarias que tenemos el celular en la mano mediante una base para colocar el celular en los momentos que no lo estamos utilizando. Sensor 2) Controlar el funcionamiento y generar información estádistica relevante de la maquinaria industrial de cualquier tipo de industria o producto.
+
+Uso del Blynk: Por medio de sensores de presión que controlen por ejemplo el encendido y apagado de la línea mientras ésta va produciendo. 
 
 ###agregar sus proyectos
 
