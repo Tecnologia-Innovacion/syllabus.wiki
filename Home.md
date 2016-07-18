@@ -34,7 +34,7 @@ Participantes: Daniel Gallegos, Álvaro Monge, Ximena Ruíz, Rebeca Matamoros, H
 
 Objetivo: Sensor 1) Controlar las horas diarias que tenemos el celular en la mano mediante una base para colocar el celular en los momentos que no lo estamos utilizando. Sensor 2) Controlar el funcionamiento y generar información estádistica relevante de la maquinaria industrial de cualquier tipo de industria o producto.
 
-Uso del Blynk: Por medio de sensores de presión que controlen por ejemplo el encendido y apagado de la línea mientras ésta va produciendo. 
+Uso del Blynk: Sensor 1) Blynk permite ser el dispositivo que recolecta la información sobre el uso de la base donde se coloca el celular cuando no está en uso. Por medio de un sensor de presión (o sea cuando la persona coloca el celular en la "base") se puede determinar la cantidad de horas diarias que la persona debería de tener el celular en su mano.     Sensor 2)Por medio de sensores de presión ubicados en los repositorios del producto terminado en línea de producción controlar por ejemplo el encendido y apagado de las maquinas dependiendo obviamente del peso según cantidad de producto terminado. 
 
 ###agregar sus proyectos
 
