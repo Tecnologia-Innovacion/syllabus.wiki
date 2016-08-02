@@ -23,11 +23,18 @@ Objetivo: Dispositivo que permita hacer monitoreo de los espacios disponibles en
 Uso del Blynk: Blynk permite ser el dispositivo que recolecta la información sobre el uso de los asientos en el transporte, con por medio de un sensor de presión (o sea cuando la persona utiliza el asiento) se puede determinar la cantidad de asientos utilizados, y por ende los disponibles.  La aplicación de Blynk muestra en un gráfico variaciones según el uso del asiento. Esta información podría ser utilizada por una segunda app programada para ser usada libremente para el usuario que muestre la totalidad de la información por unidad de transporte.
 
 ###Alarma
-Participantes:
+Participantes: Paula Bogantes, Julian Chaves, Antonio Masis, Jairo Dávila, 
 
 Objetivo: 
+1. Mediante el tacto, y el sensor de temperatura del blynk, medir la temperatura de los adultos mayores y niños para con esto monitorear constantemente este signo vital. Por medio de una alarma o un correo electrónico avisar de variaciones importantes en la misma. 
 
-Uso del Blynk:
+Uso del Blynk: 1) Sensor de temperatura. 2) Aviso de Variaciones por correo o por medio de alarma si excede una temperatura específica. 3) Permite recolección de la información histórica para determinar cambios y condiciones. 
+
+
+![](https://drive.google.com/open?id=0BxZJB4oCXln5MVBBdmY3MzhfWWs)
+
+
+
 
 ###Sensores de presión 
 Participantes: Daniel Gallegos, Álvaro Monge, Ximena Ruíz, Rebeca Matamoros, Hugo Gutierrez
